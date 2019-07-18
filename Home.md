@@ -1,8 +1,12 @@
 Stream YouTube Videos Without The Ads
 Introduction
 This article is a guide to building your own Chromecast-like device using off-the-shelf hardware, open source software and some code to tie it all together. The finished product will play YouTube videos of your choice without those pesky advertisements that YouTube often throws your way.
+
+<p>
 The Hardware
 Raspberry Pi → $35 computer with an output to an HDMI (similar to Chromecast) : Also allows playback of full HD quality videos through its built-in video decompression chip
+</p>
+
 The Software
 Youtube_dl → Python open source library : This can identify the source URL of the YouTube videos that you want to watch
 YouTube videos normally have a URL that looks something like this; https://www.youtube.com/watch?v=w6JFRi0Qm_s
