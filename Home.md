@@ -17,4 +17,5 @@ NodeJS → Web application framework that allows web development using the Javas
 SocketIO is a library under NodeJS that allows the real time sending of between applications
 The Architecture & How It Works
 
-https://code-backup-bala.s3.amazonaws.com/picture.png
+![Architecture](https://code-backup-bala.s3.amazonaws.com/picture.png)
+
