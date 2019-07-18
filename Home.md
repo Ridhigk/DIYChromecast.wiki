@@ -1,5 +1,7 @@
 Stream YouTube Videos Without The Ads
+
 Introduction
+
 This article is a guide to building your own Chromecast-like device using off-the-shelf hardware, open source software and some code to tie it all together. The finished product will play YouTube videos of your choice without those pesky advertisements that YouTube often throws your way.
 
 <p>
